@@ -9,17 +9,13 @@
 
 </div>
 
-## 👋 Sobre mim
+## Sobre mim
 
-Desenvolvedor Full Stack com foco em Java e Spring Boot, compartilhando aqui meus projetos e o que venho aprendendo.
+Desenvolvedor Full Stack com foco em Java e Spring Boot. Cursando Engenharia de Software em Brasília (DF).
 
-- 💻 Desenvolvedor **Full Stack**
-- 🎓 Cursando **Engenharia de Software**
-- 📍 **Brasília (DF), Brasil**
+## Projeto em destaque
 
-## 🚀 Projeto em destaque
-
-### 🏃 [Runner Circle](https://github.com/Fredsongomes/runner-circle)
+### [Runner Circle](https://github.com/Fredsongomes/runner-circle)
 
 Rede social de treinos de corrida e caminhada: publique o treino com foto, acompanhe o feed, busque, curta e comente.
 
@@ -37,7 +33,7 @@ Rede social de treinos de corrida e caminhada: publique o treino com foto, acomp
 - Testes nas duas pontas (JUnit + Testcontainers com PostgreSQL real; Vitest + Testing Library) e CI no GitHub Actions
 - Sobe inteiro com um `docker compose up`: Nginx, API e banco
 
-## 🛠️ Ferramentas e tecnologias
+## Ferramentas e tecnologias
 
 <div align="center">
 
@@ -47,7 +43,7 @@ Rede social de treinos de corrida e caminhada: publique o treino com foto, acomp
 
 </div>
 
-## 📫 Contato
+## Contato
 
 <div align="center">
 
