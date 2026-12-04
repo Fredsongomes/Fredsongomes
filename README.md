@@ -13,26 +13,6 @@
 
 Desenvolvedor Full Stack com foco em Java e Spring Boot. Cursando Engenharia de Software em Brasília (DF).
 
-## Projeto em destaque
-
-### [Runner Circle](https://github.com/Fredsongomes/runner-circle)
-
-Rede social de treinos de corrida e caminhada: publique o treino com foto, acompanhe o feed, busque, curta e comente.
-
-<p>
-  <img src="https://img.shields.io/badge/Java-25-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 25" />
-  <img src="https://img.shields.io/badge/Spring_Boot-4-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot 4" />
-  <img src="https://img.shields.io/badge/React-19-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/PostgreSQL-17-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL 17" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-</p>
-
-- API REST em **Spring Boot** com sessão por cookie `HttpOnly` + CSRF, Flyway e erros no padrão RFC 9457
-- Interface em **React 19** com tipos gerados a partir do OpenAPI da API
-- Testes nas duas pontas (JUnit + Testcontainers com PostgreSQL real; Vitest + Testing Library) e CI no GitHub Actions
-- Sobe inteiro com um `docker compose up`: Nginx, API e banco
-
 ## Ferramentas e tecnologias
 
 <div align="center">
